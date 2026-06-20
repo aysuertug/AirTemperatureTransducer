@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.container {
+    background: #b2f6ff;
+    width: 500px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.tempDiv {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.tempDiv label {
+    color: cadetblue;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.heading {
+    font-size: 14px;
+    color: cadetblue;
+    padding-top: 15px;
+}
+
+.tempInput {
+    width: 320px;
+    border-radius: 15px;
+    border: none;
+    height: 37px;
+    font-size: 18px;
+    outline: none;
+    color: darkcyan;
+}
